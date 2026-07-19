@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RadAssist — Support</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a2e;
+      --muted: #5c5c73;
+      --card: #f5f6fa;
+      --accent: #3a6ea5;
+      --border: #e2e4ec;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14151a;
+        --fg: #ececf1;
+        --muted: #a0a0b0;
+        --card: #1e1f26;
+        --accent: #6ea8dc;
+        --border: #2a2b33;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { text-align: center; margin-bottom: 48px; }
+    .logo {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 72px; height: 72px; border-radius: 18px;
+      background: var(--accent); color: #fff; font-size: 34px; margin-bottom: 16px;
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    .tagline { color: var(--muted); margin: 0; font-size: 16px; }
+    h2 {
+      font-size: 20px; margin: 40px 0 16px; padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px 22px; margin: 16px 0;
+    }
+    .contact a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .contact a:hover { text-decoration: underline; }
+    details {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 4px 18px; margin: 10px 0;
+    }
+    summary { cursor: pointer; font-weight: 600; padding: 12px 0; }
+    details p { margin: 0 0 14px; color: var(--muted); }
+    .lang-note { color: var(--muted); font-size: 14px; text-align: center; margin-top: 8px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 56px; }
+    .th { font-family: "Noto Sans Thai", -apple-system, sans-serif; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">⏱️</div>
+      <h1>RadAssist Support</h1>
+      <p class="tagline">Sequential timers for radiographers · ตัวจับเวลาสำหรับนักรังสีเทคนิค</p>
+    </header>
+
+    <!-- ============ ENGLISH ============ -->
+    <h2>Contact</h2>
+    <div class="card contact">
+      <p>Need help, found a bug, or have a feature request? We'd love to hear from you.</p>
+      <p>📧 Email: <a href="mailto:seksantech@gmail.com">seksantech@gmail.com</a></p>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:0;">We aim to respond within 2–3 business days.</p>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+      <summary>What is RadAssist?</summary>
+      <p>RadAssist is a purpose-built interval timer for radiographers and imaging professionals. It lets you set multiple sequential alerts within a single session — matching the multi-phase, time-critical nature of radiographic imaging.</p>
+    </details>
+
+    <details>
+      <summary>Do timers keep running when the app is closed?</summary>
+      <p>Yes. Timers continue in the background even when the app is closed or your phone is locked, and alerts will still fire at the scheduled times.</p>
+    </details>
+
+    <details>
+      <summary>Can I run more than one timer at the same time?</summary>
+      <p>Yes. You can run multiple timers concurrently and track several examinations side by side.</p>
+    </details>
+
+    <details>
+      <summary>How do I save a routine to reuse it?</summary>
+      <p>Save your timer setup as a template in the Timer Protocol library, then start it again with a single tap whenever you need it.</p>
+    </details>
+
+    <details>
+      <summary>What languages are supported?</summary>
+      <p>English and Thai. You can change the language in Settings, or let the app follow your device's system language.</p>
+    </details>
+
+    <!-- ============ THAI ============ -->
+    <div class="th">
+      <h2>ติดต่อเรา (Thai)</h2>
+      <div class="card contact">
+        <p>ต้องการความช่วยเหลือ พบข้อผิดพลาด หรือมีข้อเสนอแนะ? เรายินดีรับฟังเสมอ</p>
+        <p>📧 อีเมล: <a href="mailto:seksantech@gmail.com">seksantech@gmail.com</a></p>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:0;">เราจะพยายามตอบกลับภายใน 2–3 วันทำการ</p>
+      </div>
+
+      <h2>คำถามที่พบบ่อย</h2>
+
+      <details>
+        <summary>RadAssist คืออะไร?</summary>
+        <p>RadAssist คือตัวจับเวลาแบบช่วงเวลาที่ออกแบบมาเพื่อนักรังสีเทคนิคและบุคลากรด้านภาพวินิจฉัยโดยเฉพาะ คุณสามารถตั้งการแจ้งเตือนหลายจุดภายในเซสชันเดียว ให้สอดคล้องกับงานถ่ายภาพรังสีที่มีหลายเฟสและต้องลงมือในจังหวะที่แม่นยำ</p>
+      </details>
+
+      <details>
+        <summary>ตัวจับเวลาจะทำงานต่อเมื่อปิดแอปหรือไม่?</summary>
+        <p>ทำงานต่อ ตัวจับเวลายังคงทำงานเบื้องหลังแม้ปิดแอปหรือล็อกหน้าจอ และการแจ้งเตือนจะยังคงทำงานตามเวลาที่ตั้งไว้</p>
+      </details>
+
+      <details>
+        <summary>รันหลายตัวจับเวลาพร้อมกันได้ไหม?</summary>
+        <p>ได้ คุณสามารถรันหลายตัวจับเวลาพร้อมกันและติดตามการตรวจหลายรายการไปพร้อมกัน</p>
+      </details>
+
+      <details>
+        <summary>บันทึกรูปแบบเพื่อใช้ซ้ำได้อย่างไร?</summary>
+        <p>บันทึกการตั้งค่าตัวจับเวลาเป็นเทมเพลตในคลัง Timer Protocol แล้วเริ่มใช้งานซ้ำได้ในการแตะเพียงครั้งเดียว</p>
+      </details>
+
+      <details>
+        <summary>รองรับภาษาอะไรบ้าง?</summary>
+        <p>ภาษาอังกฤษและภาษาไทย คุณสามารถเปลี่ยนภาษาได้ในหน้าตั้งค่า หรือให้แอปใช้ภาษาตามระบบของอุปกรณ์</p>
+      </details>
+    </div>
+
+    <footer>
+      <p><a href="https://fc4b.github.io/radassist-privacy/" style="color:var(--accent);text-decoration:none;">Privacy Policy</a></p>
+      <p>© 2026 RadAssist. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
